@@ -191,15 +191,15 @@ select.lang {
 :root[data-theme="light"] .hero h1,
 :root[data-theme="light"] .hero p { color: #0F172A; }
 
-/* Butonlar: aynı boyut, aynı biçim, iki satırlı ferah hiyerarşi */
+/* Butonlar: aynı boyut, aynı biçim, 2x2 masaüstü ızgarası */
 .actions {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 280px));
+  grid-template-columns: repeat(2, minmax(0, 300px));
   justify-content: center;
   gap: 16px;
   margin-top: 40px;
 }
-@media (max-width: 900px) {
+@media (max-width: 700px) {
   .actions { grid-template-columns: 1fr; gap: 12px; justify-items: center; }
   .actions .btn { width: 100%; max-width: 320px; }
 }
@@ -211,6 +211,14 @@ select.lang {
 }
 .btn.btn-disabled:hover { opacity: 1; }
 .btn-tag { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; }
+button.btn {
+  appearance: none;
+  -webkit-appearance: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  width: 100%;
+}
 .btn {
   display: flex;
   flex-direction: column;
@@ -227,6 +235,19 @@ select.lang {
   transition: opacity 0.15s;
 }
 .btn:hover { opacity: 0.88; text-decoration: none; }
+.btn-main-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.btn-chevron {
+  flex-shrink: 0;
+  transition: transform 0.22s ease;
+}
+.btn-linux-toggle.is-open .btn-chevron {
+  transform: rotate(180deg);
+}
 .btn-main {
   font-size: 15px;
   font-weight: 600;
@@ -510,6 +531,125 @@ select.lang {
 [data-rtl="true"] .ext-notes ul {
   padding-left: 0;
   padding-right: 22px;
+}
+
+/* Collapsible Linux downloads & udev guide */
+.linux-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  max-width: 616px;
+  margin: 0 auto;
+  transition: grid-template-rows 0.28s ease, opacity 0.22s ease, margin-top 0.28s ease;
+}
+.linux-panel.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  margin-top: 16px;
+}
+.linux-panel-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+.linux-panel-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+.hero .linux-panel-hint {
+  margin: 0 0 14px;
+  max-width: none;
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+.linux-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.linux-opt-btn {
+  padding: 10px 12px;
+  min-width: 0;
+}
+.linux-opt-btn .btn-sub {
+  overflow-wrap: anywhere;
+}
+.linux-udev-mini {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.hero .linux-udev-mini p {
+  margin: 0 0 10px;
+  max-width: none;
+  font-size: 13px;
+  color: var(--muted);
+}
+.linux-code-wrap {
+  position: relative;
+  direction: ltr;
+}
+.linux-code {
+  margin: 0;
+  padding: 10px 44px 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: rgba(128, 128, 128, 0.08);
+  overflow-x: auto;
+  direction: ltr;
+  text-align: left;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.linux-copy-btn {
+  appearance: none;
+  -webkit-appearance: none;
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.15s, border-color 0.15s, background-color 0.15s;
+}
+.linux-copy-btn:hover {
+  color: var(--text);
+  border-color: var(--muted);
+}
+.linux-copy-btn.is-copied {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+@media (max-width: 700px) {
+  .linux-panel { max-width: 320px; }
+  .linux-options { grid-template-columns: 1fr; }
+  .linux-panel-box { padding: 16px; }
+  .linux-opt-btn { width: 100%; max-width: 100%; }
+}
+[data-rtl="true"] .hero .linux-panel-hint,
+[data-rtl="true"] .hero .linux-udev-mini p {
+  direction: rtl;
+  text-align: right;
+}
+[data-rtl="true"] .hero .linux-panel-hint {
+  text-align: center;
+}
+[data-rtl="true"] .linux-opt-btn .btn-sub {
+  direction: rtl;
 }
 
 /* Telefon */

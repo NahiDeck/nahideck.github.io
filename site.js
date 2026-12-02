@@ -5,12 +5,15 @@
 (function () {
   "use strict";
 
-  // Gerçek indirme bağlantıları: Android için Play Store, Windows için doğrudan en güncel release kurulum paketi ve Microsoft Store.
+  // Gerçek indirme bağlantıları: Android için Play Store, Windows ve Linux masaüstü kurulum paketleri.
   var DOWNLOADS = {
     android: "https://play.google.com/store/apps/details?id=app.nahideck.mobile",
-    windows: "https://github.com/NahiDeck/nahideck-releases/releases/latest/download/NahiDeck-setup.exe",
     // Microsoft Store ürün bağlantısı:
-    store: "https://apps.microsoft.com/store/detail/9P1JVB6MV0V0?cid=DevShareMWAPCS"
+    store: "https://apps.microsoft.com/store/detail/9P1JVB6MV0V0?cid=DevShareMWAPCS",
+    linuxAppImage: "https://github.com/NahiDeck/nahideck-releases/releases/latest/download/NahiDeck-linux-x86_64.AppImage",
+    linuxDeb: "https://github.com/NahiDeck/nahideck-releases/releases/latest/download/NahiDeck-linux-amd64.deb",
+    linuxRpm: "https://github.com/NahiDeck/nahideck-releases/releases/latest/download/NahiDeck-linux-x86_64.rpm",
+    releases: "https://github.com/NahiDeck/nahideck-releases/releases/latest"
   };
 
   var STORAGE_KEY = "nahideck_site_lang";
@@ -210,6 +213,12 @@
     document.querySelectorAll("[data-i18n]").forEach(function (node) {
       node.textContent = t(lang, node.getAttribute("data-i18n"));
     });
+    var copyBtn = document.getElementById("copy-linux-udev");
+    if (copyBtn) {
+      var label = t(lang, copyBtn.classList.contains("is-copied") ? "linux_copied" : "linux_copy_cmd");
+      copyBtn.setAttribute("aria-label", label);
+      copyBtn.setAttribute("title", label);
+    }
   }
 
   function buildLangSelect(lang, onChange) {
@@ -230,13 +239,13 @@
 
   function applyDownloads() {
     var a = document.getElementById("download-android");
-    var w = document.getElementById("download-windows");
+    var g = document.getElementById("download-github");
     if (a) {
       a.href = DOWNLOADS.android;
       a.target = "_blank";
       a.rel = "noopener";
     }
-    if (w) w.href = DOWNLOADS.windows;
+    if (g) g.href = DOWNLOADS.releases;
     var s = document.getElementById("download-store");
     var tag = document.getElementById("download-store-tag");
     if (s && DOWNLOADS.store) {
@@ -248,6 +257,95 @@
       s.removeAttribute("tabindex");
       if (tag) tag.hidden = true;
     }
+    var lApp = document.getElementById("download-linux-appimage");
+    var lDeb = document.getElementById("download-linux-deb");
+    var lRpm = document.getElementById("download-linux-rpm");
+    if (lApp) lApp.href = DOWNLOADS.linuxAppImage;
+    if (lDeb) lDeb.href = DOWNLOADS.linuxDeb;
+    if (lRpm) lRpm.href = DOWNLOADS.linuxRpm;
+  }
+
+  function setupLinuxToggle() {
+    var toggle = document.getElementById("download-linux");
+    var panel = document.getElementById("linux-panel");
+    if (!toggle || !panel) return;
+
+    function setOpen(open) {
+      toggle.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      panel.classList.toggle("is-open", open);
+      panel.setAttribute("aria-hidden", open ? "false" : "true");
+      panel.querySelectorAll("a, button").forEach(function (ctrl) {
+        ctrl.setAttribute("tabindex", open ? "0" : "-1");
+      });
+    }
+
+    toggle.addEventListener("click", function () {
+      setOpen(!panel.classList.contains("is-open"));
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && panel.classList.contains("is-open")) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+
+    if (window.location.hash === "#linux-downloads") {
+      setOpen(true);
+    }
+  }
+
+  function setupLinuxCopy() {
+    var btn = document.getElementById("copy-linux-udev");
+    var cmd = document.getElementById("linux-udev-cmd");
+    if (!btn || !cmd) return;
+
+    var COPY_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+    var CHECK_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    var resetTimer = null;
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) { /* yoksay */ }
+      document.body.removeChild(ta);
+    }
+
+    function markCopied() {
+      btn.classList.add("is-copied");
+      btn.innerHTML = CHECK_SVG;
+      var doneLabel = t(currentLang(), "linux_copied");
+      btn.setAttribute("aria-label", doneLabel);
+      btn.setAttribute("title", doneLabel);
+      if (resetTimer) clearTimeout(resetTimer);
+      resetTimer = setTimeout(function () {
+        btn.classList.remove("is-copied");
+        btn.innerHTML = COPY_SVG;
+        var idleLabel = t(currentLang(), "linux_copy_cmd");
+        btn.setAttribute("aria-label", idleLabel);
+        btn.setAttribute("title", idleLabel);
+      }, 1800);
+    }
+
+    btn.addEventListener("click", function () {
+      var text = (cmd.textContent || "").trim();
+      if (!text) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(markCopied, function () {
+          fallbackCopy(text);
+          markCopied();
+        });
+      } else {
+        fallbackCopy(text);
+        markCopied();
+      }
+    });
   }
 
   function render(lang) {
@@ -260,6 +358,8 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     applyDownloads();
+    setupLinuxToggle();
+    setupLinuxCopy();
     applyTheme(effectiveTheme());
     render(currentLang());
 

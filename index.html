@@ -43,10 +43,53 @@
           <span class="btn-sub">Windows 10 / 11</span>
           <span class="btn-tag" id="download-store-tag" data-i18n="soon" hidden>Coming soon</span>
         </a>
-        <a id="download-windows" class="btn" href="#" target="_blank" rel="noopener">
-          <span class="btn-main" data-i18n="dl_direct">Direct download</span>
-          <span class="btn-sub">Windows 10 / 11</span>
+        <button id="download-linux" class="btn btn-linux-toggle" type="button" aria-expanded="false" aria-controls="linux-panel">
+          <span class="btn-main-row">
+            <span class="btn-main" data-i18n="dl_linux">Download for Linux</span>
+            <svg class="btn-chevron" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <path d="M5.5 7.75L10 12.25l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="btn-sub" data-i18n="dl_linux_sub">DEB / RPM / AppImage</span>
+        </button>
+        <a id="download-github" class="btn" href="#" target="_blank" rel="noopener">
+          <span class="btn-main" data-i18n="dl_github">All downloads</span>
+          <span class="btn-sub" data-i18n="dl_github_sub">Windows &amp; Linux — All packages</span>
         </a>
+      </div>
+
+      <div id="linux-panel" class="linux-panel" role="region" aria-labelledby="download-linux" aria-hidden="true">
+        <div class="linux-panel-inner">
+          <div class="linux-panel-box">
+            <p class="linux-panel-hint" data-i18n="linux_section_sub">Choose the package format for your distribution.</p>
+            <div class="linux-options">
+              <a id="download-linux-deb" class="btn linux-opt-btn" href="#" target="_blank" rel="noopener" tabindex="-1">
+                <span class="btn-main">.deb (amd64)</span>
+                <span class="btn-sub" data-i18n="linux_opt_deb_sub">Ubuntu, Debian, Mint, Pop!_OS</span>
+              </a>
+              <a id="download-linux-rpm" class="btn linux-opt-btn" href="#" target="_blank" rel="noopener" tabindex="-1">
+                <span class="btn-main">.rpm (x86_64)</span>
+                <span class="btn-sub" data-i18n="linux_opt_rpm_sub">Fedora, RHEL, Nobara, openSUSE</span>
+              </a>
+              <a id="download-linux-appimage" class="btn linux-opt-btn" href="#" target="_blank" rel="noopener" tabindex="-1">
+                <span class="btn-main">AppImage (x86_64)</span>
+                <span class="btn-sub" data-i18n="linux_opt_appimage_sub">Arch, EndeavourOS, portable</span>
+              </a>
+            </div>
+            <div class="linux-udev-mini">
+              <p data-i18n="linux_udev_desc">The .deb and .rpm installers configure this automatically. If you use the AppImage and need hotkey or macro input, run once:</p>
+              <div class="linux-code-wrap" dir="ltr">
+                <pre class="linux-code"><code id="linux-udev-cmd">curl -fsSL https://github.com/NahiDeck/nahideck-releases/releases/latest/download/install-udev.sh | sudo sh</code></pre>
+                <button id="copy-linux-udev" class="linux-copy-btn" type="button" tabindex="-1" aria-label="Copy command" title="Copy command">
+                  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                    <rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
       <p class="soon">
@@ -55,7 +98,6 @@
       <div class="soon-list">
         <span>iOS</span>
         <span>macOS</span>
-        <span>Linux</span>
       </div>
     </section>
 
