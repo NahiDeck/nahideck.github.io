@@ -14,7 +14,7 @@ window.NAHI_LEGAL = {
   tr: {
     privacy: {
       title: "NahiDeck Gizlilik Politikası",
-      updated: "11 Kasım 2026",
+      updated: "7 Aralık 2026",
       blocks: [
         ["p", "NahiDeck (\"biz\", \"uygulama\" veya \"hizmet\"), kullanıcılarının kişisel verilerinin korunmasına ve gizliliğine önem verir. Bu politika; <strong>NahiDeck Android uygulamasını</strong>, <strong>NahiDeck Windows masaüstü istemcisini</strong> ve <strong>NahiDeck Web Tarayıcı Eklentisini (NahiDeck Connect)</strong> kapsar."],
         ["h", "Kısaca"],
@@ -25,6 +25,7 @@ window.NAHI_LEGAL = {
           "<strong>Haklarınız:</strong> Verilerinize erişim, düzeltme ve silme talep edebilirsiniz. Hesabınızı uygulamadan veya Hesap Silme sayfasından silebilirsiniz.",
           "<strong>Çökme raporu:</strong> Yalnızca siz gönderirseniz iletilir. Notunuz ve iletişim e-postanız isteğe bağlıdır; not olduğu gibi saklanabilir, e-posta ve IP adresleri maskelenir."
         ]],
+        ["p", "<strong>Cihaz güvenliği ve Pro lisans:</strong> NahiDeck, lisans doğrulaması için standart Android güvenlik kontrollerini kullanır. <strong>Root erişimi bulunan veya sistem yazılımı değiştirilmiş cihazlarda Pro lisans doğrulaması sorunsuz çalışmayabilir.</strong>"],
         ["h", "1. Veri sorumlusu ve iletişim"],
         ["p", "6698 sayılı KVKK ve GDPR kapsamında veri sorumlusu:"],
         ["h", "2. Yerel iletişim (bulut bağımlılığı yok)"],
@@ -133,7 +134,7 @@ window.NAHI_LEGAL = {
   en: {
     privacy: {
       title: "NahiDeck Privacy Policy",
-      updated: "November 11, 2026",
+      updated: "December 7, 2026",
       blocks: [
         ["p", "NahiDeck (\"we\", \"us\" or \"the app\") values the privacy of its users and the protection of personal data. This policy covers the <strong>NahiDeck Android app</strong>, the <strong>NahiDeck Windows desktop client</strong> and the <strong>NahiDeck web browser extension (NahiDeck Connect)</strong>."],
         ["h", "In brief"],
@@ -144,6 +145,7 @@ window.NAHI_LEGAL = {
           "<strong>Your rights:</strong> You can request access, correction and deletion. You can delete your account in the app or on the Account Deletion page.",
           "<strong>Crash reports:</strong> Sent only when you confirm. Your optional note and contact email are included; the note is stored as written, and email and IP addresses are masked."
         ]],
+        ["p", "<strong>Device security and Pro licence:</strong> NahiDeck uses standard Android security checks to verify licences. <strong>On rooted or modified devices, Pro licence verification may not work reliably.</strong>"],
         ["h", "1. Data controller and contact"],
         ["p", "Under the GDPR and applicable data protection law, the data controller is:"],
         ["h", "2. Local communication (no cloud dependency)"],
@@ -253,7 +255,7 @@ window.NAHI_LEGAL = {
   es: {
     privacy: {
       title: "Política de privacidad de NahiDeck",
-      updated: "11 de noviembre de 2026",
+      updated: "7 de diciembre de 2026",
       blocks: [
         ["p", "NahiDeck («nosotros», «la aplicación» o «el servicio») valora la privacidad de sus usuarios y la protección de sus datos personales. Esta política abarca la <strong>aplicación de NahiDeck para Android</strong>, el <strong>cliente de escritorio para Windows</strong> y la <strong>extensión para navegador (NahiDeck Connect)</strong>."],
         ["h", "En resumen"],
@@ -264,6 +266,7 @@ window.NAHI_LEGAL = {
           "<strong>Tus derechos:</strong> Puedes solicitar acceso, corrección y eliminación. Puedes eliminar tu cuenta desde la app o en la página de eliminación de cuenta.",
           "<strong>Informes de fallos:</strong> Solo se envían si lo confirmas. Tu nota y tu correo de contacto (opcionales) se incluyen; la nota se guarda tal cual, y las direcciones de correo e IP se ocultan."
         ]],
+        ["p", "<strong>Seguridad del dispositivo y licencia Pro:</strong> NahiDeck utiliza las comprobaciones de seguridad estándar de Android para verificar las licencias. <strong>En dispositivos con root o con el sistema modificado, la verificación de la licencia Pro puede no funcionar correctamente.</strong>"],
         ["h", "1. Responsable del tratamiento y contacto"],
         ["p", "Según el RGPD y la normativa aplicable, el responsable del tratamiento es:"],
         ["h", "2. Comunicación local (sin dependencia de la nube)"],
@@ -373,7 +376,7 @@ window.NAHI_LEGAL = {
   "pt-BR": {
     privacy: {
       title: "Política de Privacidade do NahiDeck",
-      updated: "11 de novembro de 2026",
+      updated: "7 de dezembro de 2026",
       blocks: [
         ["p", "O NahiDeck («nós», «aplicativo» ou «serviço») valoriza a privacidade de seus usuários e a proteção dos dados pessoais. Esta política abrange o <strong>aplicativo NahiDeck para Android</strong>, o <strong>cliente NahiDeck para Windows</strong> e a <strong>extensão para navegador (NahiDeck Connect)</strong>."],
         ["h", "Em resumo"],
@@ -384,6 +387,7 @@ window.NAHI_LEGAL = {
           "<strong>Seus direitos:</strong> Você pode pedir acesso, correção e exclusão. Pode excluir sua conta pelo app ou na página de exclusão de conta.",
           "<strong>Relatórios de falhas:</strong> Enviados somente se você confirmar. Sua nota e seu e-mail de contato (opcionais) são incluídos; a nota é guardada como foi escrita, e e-mails e IPs são ocultados."
         ]],
+        ["p", "<strong>Segurança do dispositivo e licença Pro:</strong> O NahiDeck utiliza verificações de segurança padrão do Android para validar licenças. <strong>Em dispositivos com root ou com o sistema modificado, a verificação da licença Pro pode não funcionar corretamente.</strong>"],
         ["h", "1. Controlador dos dados e contato"],
         ["p", "Conforme o RGPD e a legislação aplicável, o controlador dos dados é:"],
         ["h", "2. Comunicação local (sem dependência de nuvem)"],
@@ -493,7 +497,7 @@ window.NAHI_LEGAL = {
   de: {
     privacy: {
       title: "NahiDeck Datenschutzerklärung",
-      updated: "11. November 2026",
+      updated: "7. Dezember 2026",
       blocks: [
         ["p", "NahiDeck («wir», «die App» oder «der Dienst») legt großen Wert auf den Schutz personenbezogener Daten seiner Nutzer. Diese Erklärung gilt für die <strong>NahiDeck-App für Android</strong>, den <strong>NahiDeck-Client für Windows</strong> und die <strong>Browser-Erweiterung (NahiDeck Connect)</strong>."],
         ["h", "Kurz zusammengefasst"],
@@ -504,6 +508,7 @@ window.NAHI_LEGAL = {
           "<strong>Ihre Rechte:</strong> Sie können Auskunft, Berichtigung und Löschung verlangen. Ihr Konto können Sie in der App oder auf der Seite zur Kontolöschung entfernen.",
           "<strong>Absturzberichte:</strong> Werden nur nach Ihrer Bestätigung gesendet. Ihre optionale Notiz und E-Mail-Adresse werden mitgesendet; die Notiz wird unverändert gespeichert, E-Mail- und IP-Adressen werden unkenntlich gemacht."
         ]],
+        ["p", "<strong>Gerätesicherheit und Pro-Lizenz:</strong> NahiDeck nutzt standardmäßige Android-Sicherheitsprüfungen zur Lizenzprüfung. <strong>Auf gerooteten oder veränderten Geräten funktioniert die Pro-Lizenzprüfung möglicherweise nicht zuverlässig.</strong>"],
         ["h", "1. Verantwortliche Stelle und Kontakt"],
         ["p", "Verantwortlich im Sinne der DSGVO und des anwendbaren Datenschutzrechts ist:"],
         ["h", "2. Lokale Kommunikation (keine Cloud-Abhängigkeit)"],
@@ -613,7 +618,7 @@ window.NAHI_LEGAL = {
   fr: {
     privacy: {
       title: "Politique de confidentialité de NahiDeck",
-      updated: "11 novembre 2026",
+      updated: "7 décembre 2026",
       blocks: [
         ["p", "NahiDeck («nous», «l’application» ou «le service») accorde une grande importance à la vie privée de ses utilisateurs et à la protection des données personnelles. Cette politique couvre l’<strong>application NahiDeck pour Android</strong>, le <strong>client NahiDeck pour Windows</strong> et l’<strong>extension de navigateur (NahiDeck Connect)</strong>."],
         ["h", "En bref"],
@@ -624,6 +629,7 @@ window.NAHI_LEGAL = {
           "<strong>Vos droits :</strong> Vous pouvez demander l’accès, la rectification et la suppression. Vous pouvez supprimer votre compte depuis l’application ou la page de suppression de compte.",
           "<strong>Rapports de plantage :</strong> Envoyés uniquement après votre confirmation. Votre note et votre e-mail de contact (facultatifs) sont inclus ; la note est conservée telle quelle, les adresses e-mail et IP sont masquées."
         ]],
+        ["p", "<strong>Sécurité de l'appareil et licence Pro :</strong> NahiDeck s'appuie sur les contrôles de sécurité Android standard pour vérifier les licences. <strong>Sur les appareils rootés ou modifiés, la vérification de la licence Pro peut ne pas fonctionner de manière fiable.</strong>"],
         ["h", "1. Responsable du traitement et contact"],
         ["p", "Au sens du RGPD et de la législation applicable, le responsable du traitement est :"],
         ["h", "2. Communication locale (aucune dépendance au cloud)"],
@@ -733,7 +739,7 @@ window.NAHI_LEGAL = {
   az: {
     privacy: {
       title: "NahiDeck Məxfilik Siyasəti",
-      updated: "11 noyabr 2026",
+      updated: "7 dekabr 2026",
       blocks: [
         ["p", "NahiDeck («biz», «tətbiq» və ya «xidmət») istifadəçilərinin məxfiliyinə və şəxsi məlumatların qorunmasına önəm verir. Bu siyasət <strong>NahiDeck Android tətbiqini</strong>, <strong>NahiDeck Windows masaüstü müştərisini</strong> və <strong>brauzer genişlənməsini (NahiDeck Connect)</strong> əhatə edir."],
         ["h", "Qısa məzmun"],
@@ -744,6 +750,7 @@ window.NAHI_LEGAL = {
           "<strong>Hüquqlarınız:</strong> Məlumatlarınıza giriş, düzəliş və silinmə tələb edə bilərsiniz. Hesabı tətbiqdən və ya hesab silmə səhifəsindən silə bilərsiniz.",
           "<strong>Çökmə hesabatları:</strong> Yalnız siz təsdiq etdikdə göndərilir. Könüllü qeydiniz və əlaqə e-poçtunuz daxil edilir; qeyd olduğu kimi saxlanılır, e-poçt və IP ünvanları gizlədilir."
         ]],
+        ["p", "<strong>Cihaz təhlükəsizliyi və Pro lisenziya:</strong> NahiDeck lisenziyaları doğrulamaq üçün standart Android təhlükəsizlik yoxlamalarından istifadə edir. <strong>Root edilmiş və ya sistem proqramı dəyişdirilmiş cihazlarda Pro lisenziya doğrulaması problemsiz işləməyə bilər.</strong>"],
         ["h", "1. Məlumat nəzarətçisi və əlaqə"],
         ["p", "GDPR və tətbiq olunan məlumat qorunması qanunvericiliyinə əsasən məlumat nəzarətçisi:"],
         ["h", "2. Yerli əlaqə (buluda bağlılıq yoxdur)"],
@@ -853,7 +860,7 @@ window.NAHI_LEGAL = {
   "zh-TW": {
     privacy: {
       title: "NahiDeck 隱私權政策",
-      updated: "2026 年 11 月 11 日",
+      updated: "2026 年 12 月 7 日",
       blocks: [
         ["p", "NahiDeck（以下稱「我們」或「本應用程式」）重視使用者的隱私與個人資料保護。本政策涵蓋 <strong>NahiDeck Android 應用程式</strong>、<strong>NahiDeck Windows 桌面用戶端</strong>，以及 <strong>NahiDeck 瀏覽器擴充功能（NahiDeck Connect）</strong>。"],
         ["h", "簡要摘要"],
@@ -864,6 +871,7 @@ window.NAHI_LEGAL = {
           "<strong>您的權利：</strong>您可以要求查閱、更正與刪除。您可以在 App 內或帳號刪除頁面刪除帳號。",
           "<strong>當機報告：</strong>僅在您確認後傳送。選填的備註與聯絡電子郵件會一併傳送；備註將照原樣保存，電子郵件與 IP 位址會被遮蔽。"
         ]],
+        ["p", "<strong>裝置安全與 Pro 授權：</strong>NahiDeck 使用標準的 Android 安全檢查來驗證授權。<strong>在已 Root 或修改過系統軟體的裝置上，Pro 授權驗證可能無法正常運作。</strong>"],
         ["h", "1. 資料控制者與聯絡方式"],
         ["p", "依 GDPR 及適用之資料保護法規，資料控制者為："],
         ["h", "2. 本機通訊（不依賴雲端）"],
@@ -973,7 +981,7 @@ window.NAHI_LEGAL = {
   "zh-CN": {
     privacy: {
       title: "NahiDeck 隐私政策",
-      updated: "2026 年 11 月 11 日",
+      updated: "2026 年 12 月 7 日",
       blocks: [
         ["p", "NahiDeck（以下简称“我们”或“本应用”）重视用户的隐私和个人信息保护。本政策涵盖 <strong>NahiDeck Android 应用</strong>、<strong>NahiDeck Windows 桌面客户端</strong>以及 <strong>NahiDeck 浏览器扩展（NahiDeck Connect）</strong>。"],
         ["h", "简要摘要"],
@@ -984,6 +992,7 @@ window.NAHI_LEGAL = {
           "<strong>您的权利：</strong>您可以请求访问、更正与删除。您可以在应用内或账号删除页面删除账号。",
           "<strong>崩溃报告：</strong>仅在您确认后发送。可选的备注与联系邮箱会一并发送；备注将按原样保存，邮箱与 IP 地址会被遮蔽。"
         ]],
+        ["p", "<strong>设备安全与 Pro 许可证：</strong>NahiDeck 使用标准的 Android 安全检查来验证许可证。<strong>在已 Root 或修改过系统软件的设备上，Pro 许可证验证可能无法正常使用。</strong>"],
         ["h", "1. 数据控制者与联系方式"],
         ["p", "依据 GDPR 及适用的数据保护法律，数据控制者为："],
         ["h", "2. 本地通信（不依赖云端）"],
@@ -1093,7 +1102,7 @@ window.NAHI_LEGAL = {
   "pt-PT": {
     privacy: {
       title: "Política de Privacidade do NahiDeck",
-      updated: "11 de novembro de 2026",
+      updated: "7 de dezembro de 2026",
       blocks: [
         ["p", "O NahiDeck («nós», «aplicação» ou «serviço») valoriza a privacidade dos seus utilizadores e a proteção dos dados pessoais. Esta política abrange a <strong>aplicação NahiDeck para Android</strong>, o <strong>cliente NahiDeck para Windows</strong> e a <strong>extensão de navegador web (NahiDeck Connect)</strong>."],
         ["h", "Em resumo"],
@@ -1104,6 +1113,7 @@ window.NAHI_LEGAL = {
           "<strong>Os seus direitos:</strong> Pode solicitar acesso, retificação e eliminação. Pode eliminar a sua conta na aplicação ou na página de Eliminação de Conta.",
           "<strong>Relatórios de falhas:</strong> Enviados apenas mediante a sua confirmação. A sua nota e o seu e-mail de contacto opcionais são incluídos; a nota é guardada tal como foi escrita, e os endereços de e-mail e de IP são mascarados."
         ]],
+        ["p", "<strong>Segurança do dispositivo e licença Pro:</strong> O NahiDeck utiliza verificações de segurança padrão do Android para validar licenças. <strong>Em dispositivos com root ou com o sistema modificado, a verificação da licença Pro poderá não funcionar corretamente.</strong>"],
         ["h", "1. Responsável pelo tratamento e contacto"],
         ["p", "Nos termos do RGPD e da legislação aplicável de proteção de dados, o responsável pelo tratamento dos dados é:"],
         ["h", "2. Comunicação local (sem dependência da nuvem)"],
@@ -1213,7 +1223,7 @@ window.NAHI_LEGAL = {
   it: {
     privacy: {
       title: "Informativa sulla privacy di NahiDeck",
-      updated: "11 novembre 2026",
+      updated: "7 dicembre 2026",
       blocks: [
         ["p", "NahiDeck (\"noi\", \"l'applicazione\" o \"il servizio\") attribuisce grande valore alla privacy dei propri utenti e alla protezione dei dati personali. La presente informativa copre l'<strong>applicazione Android NahiDeck</strong>, il <strong>client desktop Windows NahiDeck</strong> e l'<strong>estensione per browser web (NahiDeck Connect)</strong>."],
         ["h", "In breve"],
@@ -1224,6 +1234,7 @@ window.NAHI_LEGAL = {
           "<strong>I tuoi diritti:</strong> Puoi richiedere l'accesso, la rettifica e la cancellazione. Puoi eliminare il tuo account nell'app o nella pagina di eliminazione dell'account.",
           "<strong>Segnalazioni di arresto anomalo:</strong> Inviate solo previa tua conferma. La nota facoltativa e l'email di contatto sono incluse; la nota viene conservata così come scritta, mentre gli indirizzi email e IP vengono mascherati."
         ]],
+        ["p", "<strong>Sicurezza del dispositivo e licenza Pro:</strong> NahiDeck utilizza i controlli di sicurezza standard di Android per verificare le licenze. <strong>Sui dispositivi con root o con software di sistema modificato, la verifica della licenza Pro potrebbe non funzionare correttamente.</strong>"],
         ["h", "1. Titolare del trattamento e contatti"],
         ["p", "Ai sensi del GDPR e della normativa applicabile sulla protezione dei dati, il titolare del trattamento è:"],
         ["h", "2. Comunicazione locale (nessuna dipendenza dal cloud)"],
@@ -1333,7 +1344,7 @@ window.NAHI_LEGAL = {
   pl: {
     privacy: {
       title: "Polityka prywatności NahiDeck",
-      updated: "11 listopada 2026 r.",
+      updated: "7 grudnia 2026 r.",
       blocks: [
         ["p", "NahiDeck („my”, „nasz” lub „usługa”) przykłada dużą wagę do ochrony prywatności swoich użytkowników i bezpieczeństwa danych osobowych. Niniejsza polityka obejmuje <strong>aplikację NahiDeck na system Android</strong>, <strong>klienta NahiDeck na system Windows</strong> oraz <strong>rozszerzenie przeglądarki internetowej (NahiDeck Connect)</strong>."],
         ["h", "W skrócie"],
@@ -1344,6 +1355,7 @@ window.NAHI_LEGAL = {
           "<strong>Twoje prawa:</strong> Możesz zażądać dostępu, sprostowania i usunięcia. Możesz usunąć swoje konto w aplikacji lub na stronie usuwania konta.",
           "<strong>Raporty o awariach:</strong> Wysyłane tylko za Twoim potwierdzeniem. Twoja opcjonalna notatka i e-mail kontaktowy są dołączane; notatka jest zapisywana w pierwotnej formie, a adresy e-mail i IP są maskowane."
         ]],
+        ["p", "<strong>Bezpieczeństwo urządzenia i licencja Pro:</strong> NahiDeck korzysta ze standardowych zabezpieczeń systemu Android do weryfikacji licencji. <strong>Na urządzeniach z dostępem root lub ze zmodyfikowanym systemem weryfikacja licencji Pro może nie działać prawidłowo.</strong>"],
         ["h", "1. Administrator danych i kontakt"],
         ["p", "Zgodnie z RODO i obowiązującymi przepisami o ochronie danych administratorem danych jest:"],
         ["h", "2. Komunikacja lokalna (brak zależności od chmury)"],
@@ -1453,7 +1465,7 @@ window.NAHI_LEGAL = {
   ru: {
     privacy: {
       title: "Политика конфиденциальности NahiDeck",
-      updated: "11 ноября 2026 г.",
+      updated: "7 декабря 2026 г.",
       blocks: [
         ["p", "NahiDeck («мы», «приложение» или «сервис») уделяет особое внимание защите конфиденциальности пользователей и безопасности персональных данных. Настоящая политика распространяется на <strong>Android-приложение NahiDeck</strong>, <strong>десктопный клиент NahiDeck для Windows</strong> и <strong>расширение для веб-браузеров (NahiDeck Connect)</strong>."],
         ["h", "Кратко"],
@@ -1464,6 +1476,7 @@ window.NAHI_LEGAL = {
           "<strong>Ваши права:</strong> Вы можете запросить доступ, исправление и удаление данных. Удалить аккаунт можно в приложении или на странице удаления аккаунта.",
           "<strong>Отчеты о сбоях:</strong> Отправляются только с вашего подтверждения. Необязательный комментарий и контактный адрес эл. почты включаются в отчет; комментарий сохраняется как есть, а адреса эл. почты и IP-адреса маскируются."
         ]],
+        ["p", "<strong>Безопасность устройства и лицензия Pro:</strong> NahiDeck использует стандартные проверки безопасности Android для подтверждения лицензий. <strong>На устройствах с root-доступом или изменённой системой проверка лицензии Pro может работать нестабильно.</strong>"],
         ["h", "1. Оператор данных и контакты"],
         ["p", "В соответствии с GDPR и применимым законодательством о защите персональных данных оператором данных является:"],
         ["h", "2. Локальное взаимодействие (без зависимости от облака)"],
@@ -1573,7 +1586,7 @@ window.NAHI_LEGAL = {
   id: {
     privacy: {
       title: "Kebijakan Privasi NahiDeck",
-      updated: "11 November 2026",
+      updated: "7 Desember 2026",
       blocks: [
         ["p", "NahiDeck (\"kami\", \"aplikasi\", atau \"layanan\") menghargai privasi penggunanya dan perlindungan data pribadi. Kebijakan ini mencakup <strong>aplikasi Android NahiDeck</strong>, <strong>klien desktop Windows NahiDeck</strong>, dan <strong>ekstensi browser web (NahiDeck Connect)</strong>."],
         ["h", "Secara singkat"],
@@ -1584,6 +1597,7 @@ window.NAHI_LEGAL = {
           "<strong>Hak-hak Anda:</strong> Anda dapat meminta akses, perbaikan, dan penghapusan data. Anda dapat menghapus akun Anda di aplikasi atau di halaman Penghapusan Akun.",
           "<strong>Laporan kerusakan:</strong> Hanya dikirim jika Anda mengonfirmasi. Catatan opsional dan email kontak Anda disertakan; catatan disimpan apa adanya, sedangkan alamat email dan IP disamarkan."
         ]],
+        ["p", "<strong>Keamanan perangkat dan lisensi Pro:</strong> NahiDeck menggunakan pemeriksaan keamanan standar Android untuk memverifikasi lisensi. <strong>Pada perangkat yang di-root atau sistemnya telah dimodifikasi, verifikasi lisensi Pro mungkin tidak berfungsi dengan baik.</strong>"],
         ["h", "1. Pengendali data dan kontak"],
         ["p", "Berdasarkan GDPR dan peraturan perlindungan data yang berlaku, pengendali data adalah:"],
         ["h", "2. Komunikasi lokal (tanpa ketergantungan cloud)"],
@@ -1693,7 +1707,7 @@ window.NAHI_LEGAL = {
   vi: {
     privacy: {
       title: "Chính sách quyền riêng tư của NahiDeck",
-      updated: "11 tháng 11 năm 2026",
+      updated: "7 tháng 12 năm 2026",
       blocks: [
         ["p", "NahiDeck (\"chúng tôi\", \"ứng dụng\", hoặc \"dịch vụ\") coi trọng quyền riêng tư của người dùng và bảo vệ dữ liệu cá nhân. Chính sách này áp dụng cho <strong>ứng dụng Android NahiDeck</strong>, <strong>ứng dụng máy tính Windows NahiDeck</strong> và <strong>tiện ích mở rộng trình duyệt web (NahiDeck Connect)</strong>."],
         ["h", "Tóm tắt"],
@@ -1704,6 +1718,7 @@ window.NAHI_LEGAL = {
           "<strong>Quyền của bạn:</strong> Bạn có quyền yêu cầu truy cập, chỉnh sửa và xóa dữ liệu. Bạn có thể xóa tài khoản trong ứng dụng hoặc tại trang Xóa tài khoản.",
           "<strong>Báo cáo sự cố:</strong> Chỉ được gửi khi bạn xác nhận. Ghi chú và email liên hệ tùy chọn sẽ được gửi kèm; ghi chú được lưu nguyên văn, còn email và địa chỉ IP sẽ được che dấu."
         ]],
+        ["p", "<strong>Bảo mật thiết bị và giấy phép Pro:</strong> NahiDeck sử dụng các bước kiểm tra bảo mật tiêu chuẩn của Android để xác minh giấy phép. <strong>Trên thiết bị đã root hoặc đã chỉnh sửa phần mềm hệ thống, việc xác minh giấy phép Pro có thể không hoạt động ổn định.</strong>"],
         ["h", "1. Bên kiểm soát dữ liệu và liên hệ"],
         ["p", "Theo GDPR và luật bảo vệ dữ liệu hiện hành, bên kiểm soát dữ liệu là:"],
         ["h", "2. Giao tiếp cục bộ (không phụ thuộc đám mây)"],
@@ -1813,7 +1828,7 @@ window.NAHI_LEGAL = {
   ja: {
     privacy: {
       title: "NahiDeck プライバシーポリシー",
-      updated: "2026年11月11日",
+      updated: "2026年12月7日",
       blocks: [
         ["p", "NahiDeck（以下「当社」、「本アプリ」または「本サービス」）は、ユーザーのプライバシー保護および個人データの保護を重視しています。本ポリシーは、<strong>NahiDeck Androidアプリ</strong>、<strong>NahiDeck Windowsデスクトップクライアント</strong>、および<strong>Webブラウザ拡張機能（NahiDeck Connect）</strong>に適用されます。"],
         ["h", "概要"],
@@ -1824,6 +1839,7 @@ window.NAHI_LEGAL = {
           "<strong>お客様の権利：</strong>アクセス、訂正、および削除を要求できます。アカウントはアプリ内またはアカウント削除ページから削除できます。",
           "<strong>クラッシュレポート：</strong>お客様が確認した場合にのみ送信されます。任意のメモおよび連絡先メールアドレスが含まれます。メモは入力された通りに保存され、メールアドレスおよびIPアドレスはマスキングされます。"
         ]],
+        ["p", "<strong>端末のセキュリティと Pro ライセンス：</strong>NahiDeck はライセンス認証に Android の標準セキュリティチェックを使用します。<strong>root 化された端末やシステムソフトウェアが変更された端末では、Pro ライセンス認証が正常に動作しない場合があります。</strong>"],
         ["h", "1. データ管理者および連絡先"],
         ["p", "GDPRおよび適用されるデータ保護法に基づき、データ管理者は以下の通りです："],
         ["h", "2. ローカル通信（クラウド非依存）"],
@@ -1933,7 +1949,7 @@ window.NAHI_LEGAL = {
   ko: {
     privacy: {
       title: "NahiDeck 개인정보 처리방침",
-      updated: "2026년 11월 11일",
+      updated: "2026년 12월 7일",
       blocks: [
         ["p", "NahiDeck(\"당사\", \"앱\" 또는 \"서비스\")은 이용자의 개인정보 보호 및 권리 보호를 매우 중요하게 여깁니다. 본 방침은 <strong>NahiDeck Android 앱</strong>, <strong>NahiDeck Windows 데스크톱 클라이언트</strong> 및 <strong>웹 브라우저 확장 프로그램(NahiDeck Connect)</strong>에 적용됩니다."],
         ["h", "요약"],
@@ -1944,6 +1960,7 @@ window.NAHI_LEGAL = {
           "<strong>이용자의 권리:</strong> 데이터 열람, 정정 및 삭제를 요청할 수 있습니다. 앱 내 또는 계정 삭제 페이지에서 계정을 직접 삭제할 수 있습니다.",
           "<strong>오류 보고서:</strong> 이용자가 전송을 확인한 경우에만 전달됩니다. 선택적 메모와 연락처 이메일이 포함되며 메모는 작성된 그대로 저장되고 이메일과 IP 주소는 마스킹 처리됩니다."
         ]],
+        ["p", "<strong>기기 보안 및 Pro 라이선스:</strong> NahiDeck은 라이선스 확인을 위해 표준 Android 보안 검사를 사용합니다. <strong>루팅되었거나 시스템 소프트웨어가 변경된 기기에서는 Pro 라이선스 인증이 원활히 작동하지 않을 수 있습니다.</strong>"],
         ["h", "1. 개인정보 처리자 및 연락처"],
         ["p", "GDPR 및 관련 개인정보 보호 법령에 따른 개인정보 처리자는 다음과 같습니다:"],
         ["h", "2. 로컬 통신(클라우드 비의존)"],
@@ -2053,7 +2070,7 @@ window.NAHI_LEGAL = {
   hi: {
     privacy: {
       title: "NahiDeck गोपनीयता नीति",
-      updated: "11 नवंबर 2026",
+      updated: "7 दिसंबर 2026",
       blocks: [
         ["p", "NahiDeck (\"हम\", \"हमारा\" या \"ऐप\") अपने उपयोगकर्ताओं की गोपनीयता और व्यक्तिगत डेटा की सुरक्षा को अत्यधिक महत्व देता है। यह नीति <strong>NahiDeck Android ऐप</strong>, <strong>NahiDeck Windows डेस्कटॉप क्लाइंट</strong> और <strong>वेब ब्राउज़र एक्सटेंशन (NahiDeck Connect)</strong> को कवर करती है।"],
         ["h", "संक्षेप में"],
@@ -2064,6 +2081,7 @@ window.NAHI_LEGAL = {
           "<strong>आपके अधिकार:</strong> आप डेटा एक्सेस, सुधार और हटाने का अनुरोध कर सकते हैं। आप ऐप में या खाता हटाने वाले पेज पर अपना खाता हटा सकते हैं।",
           "<strong>क्रैश रिपोर्ट:</strong> केवल आपकी पुष्टि के बाद ही भेजी जाती हैं। आपका वैकल्पिक नोट और संपर्क ईमेल शामिल हैं; नोट को वैसे ही संग्रहीत किया जाता है जैसे लिखा गया है, और ईमेल और आईपी पते छुपा दिए जाते हैं।"
         ]],
+        ["p", "<strong>डिवाइस सुरक्षा और Pro लाइसेंस:</strong> NahiDeck लाइसेंस सत्यापित करने के लिए मानक Android सुरक्षा जांच का उपयोग करता है। <strong>रूट किए गए या बदले गए सिस्टम सॉफ्टवेयर वाले डिवाइस पर Pro लाइसेंस सत्यापन सही से काम नहीं कर सकता।</strong>"],
         ["h", "1. डेटा नियंत्रक और संपर्क"],
         ["p", "GDPR और लागू डेटा सुरक्षा कानूनों के तहत, डेटा नियंत्रक है:"],
         ["h", "2. स्थानीय संचार (क्लाउड पर कोई निर्भरता नहीं)"],
@@ -2173,7 +2191,7 @@ window.NAHI_LEGAL = {
   my: {
     privacy: {
       title: "NahiDeck ကိုယ်ရေးအချက်အလက် လုံခြုံမှုမူဝါဒ",
-      updated: "၂၀၂၆ ခုနှစ်၊ နိုဝင်ဘာလ ၁၁ ရက်",
+      updated: "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ ၇ ရက်",
       blocks: [
         ["p", "NahiDeck (\"ကျွန်ုပ်တို့\" သို့မဟုတ် \"အက်ပ်\") သည် အသုံးပြုသူများ၏ ကိုယ်ရေးကိုယ်တာလုံခြုံမှုနှင့် ကိုယ်ရေးအချက်အလက် ကာကွယ်ရေးကို အလွန်အလေးထားပါသည်။ ဤမူဝါဒသည် <strong>NahiDeck Android အက်ပ်</strong>၊ <strong>NahiDeck Windows ဒက်စ်တော့ခ်အက်ပ်</strong> နှင့် <strong>ဝဘ်ဘရောက်ဆာ extension (NahiDeck Connect)</strong> တို့နှင့် သက်ဆိုင်ပါသည်။"],
         ["h", "အကျဉ်းချုပ်"],
@@ -2184,6 +2202,7 @@ window.NAHI_LEGAL = {
           "<strong>သင့်အခွင့်အရေးများ -</strong> သင်၏ဒေတာကို ကြည့်ရှုခွင့်၊ ပြင်ဆင်ခွင့်နှင့် ဖျက်ပစ်ခွင့်တို့ကို တောင်းဆိုနိုင်ပါသည်။ အက်ပ်အတွင်း သို့မဟုတ် အကောင့်ဖျက်ခြင်းစာမျက်နှာမှတစ်ဆင့် သင့်အကောင့်ကို ဖျက်နိုင်ပါသည်။",
           "<strong>ချွတ်ယွင်းမှုအစီရင်ခံစာများ -</strong> သင်အတည်ပြုမှသာ ပေးပို့ပါသည်။ သင်ထည့်သွင်းလိုပါက မှတ်ချက်နှင့် အီးမေးလ်လိပ်စာတို့ ပါဝင်မည်ဖြစ်ပြီး မှတ်ချက်ကို ရေးထားသည့်အတိုင်း သိမ်းဆည်းကာ အီးမေးလ်နှင့် IP လိပ်စာများကို ဖုံးကွယ်ထားမည်ဖြစ်ပါသည်။"
         ]],
+        ["p", "<strong>စက်ပစ္စည်း လုံခြုံရေးနှင့် Pro လိုင်စင်-</strong> NahiDeck သည် လိုင်စင်များကို အတည်ပြုရန် Android စံလုံခြုံရေး စစ်ဆေးမှုများကို အသုံးပြုပါသည်။ <strong>Root လုပ်ထားသော သို့မဟုတ် စနစ်ဆော့ဖ်ဝဲ ပြောင်းလဲထားသော စက်များတွင် Pro လိုင်စင် အတည်ပြုမှု ကောင်းစွာ အလုပ်မလုပ်နိုင်ပါ။</strong>"],
         ["h", "1. ဒေတာထိန်းချုပ်သူနှင့် ဆက်သွယ်ရန်"],
         ["p", "GDPR နှင့် သက်ဆိုင်ရာ ဒေတာကာကွယ်ရေးဥပဒေများအရ ဒေတာထိန်းချုပ်သူမှာ -"],
         ["h", "2. ဒေသတွင်းချိတ်ဆက်မှု (Cloud ပေါ်တွင် မှီခိုမှုမရှိပါ)"],
@@ -2293,7 +2312,7 @@ window.NAHI_LEGAL = {
   ar: {
     privacy: {
       title: "سياسة خصوصية NahiDeck",
-      updated: "11 نوفمبر 2026",
+      updated: "7 ديسمبر 2026",
       blocks: [
         ["p", "يولي NahiDeck (\"نحن\" أو \"التطبيق\" أو \"الخدمة\") أهمية قصوى لخصوصية مستخدميه وحماية البيانات الشخصية. تنطبق هذه السياسة على <strong>تطبيق NahiDeck لنظام Android</strong> و<strong>عميل NahiDeck لنظام Windows</strong> و<strong>إضافة متصفح الويب (NahiDeck Connect)</strong>."],
         ["h", "باختصار"],
@@ -2304,6 +2323,7 @@ window.NAHI_LEGAL = {
           "<strong>حقوقك:</strong> يمكنك طلب الوصول إلى بياناتك وتصحيحها وحذفها. يمكنك حذف حسابك من داخل التطبيق أو من صفحة حذف الحساب.",
           "<strong>تقارير الأعطال:</strong> لا تُرسل إلا بعد تأكيدك. يتم تضمين ملاحظتك الاختيارية والبريد الإلكتروني للتواصل؛ وتُحفظ الملاحظة كما هي، بينما يتم حجب عناوين البريد الإلكتروني و IP."
         ]],
+        ["p", "<strong>أمان الجهاز وترخيص Pro:</strong> يستخدم NahiDeck فحوصات الأمان القياسية في نظام Android للتحقق من التراخيص. <strong>على الأجهزة التي تحتوي على روت أو التي تم تعديل نظامها، قد لا يعمل التحقق من ترخيص Pro بشكل سليم.</strong>"],
         ["h", "1. مراقب البيانات والتواصل"],
         ["p", "وفقًا للائحة العامة لحماية البيانات (GDPR) وقوانين حماية البيانات المعمول بها، فإن مراقب البيانات هو:"],
         ["h", "2. الاتصال المحلي (لا يوجد اعتماد على السحابة)"],
@@ -2413,7 +2433,7 @@ window.NAHI_LEGAL = {
   fa: {
     privacy: {
       title: "سیاست حفظ حریم خصوصی NahiDeck",
-      updated: "۱۱ نوامبر ۲۰۲۶",
+      updated: "۷ دسامبر ۲۰۲۶",
       blocks: [
         ["p", "برنامه NahiDeck («ما»، «برنامه» یا «سرویس») به حفظ حریم خصوصی کاربران و حفاظت از داده‌های شخصی اهمیت ویژه‌ای می‌دهد. این سیاست‌نامه شامل <strong>برنامه Android برنامه NahiDeck</strong>، <strong>کلاینت دسکتاپ Windows برنامه NahiDeck</strong> و <strong>افزونه مرورگر وب (NahiDeck Connect)</strong> می‌باشد."],
         ["h", "به طور خلاصه"],
@@ -2424,6 +2444,7 @@ window.NAHI_LEGAL = {
           "<strong>حقوق شما:</strong> شما می‌توانید درخواست دسترسی، تصحیح و حذف داده‌های خود را داشته باشید. می‌توانید حساب خود را از داخل برنامه یا از طریق صفحه حذف حساب کاربری پاک کنید.",
           "<strong>گزارش‌های خرابی:</strong> تنها پس از تأیید شما ارسال می‌شوند. یادداشت اختیاری و ایمیل تماس شما ارسال می‌شود؛ یادداشت همان‌گونه که نوشته شده ذخیره شده و ایمیل و آدرس‌های IP ماسک می‌شوند."
         ]],
+        ["p", "<strong>امنیت دستگاه و مجوز Pro:</strong> برنامه NahiDeck برای اعتبارسنجی مجوزها از بررسی‌های امنیتی استاندارد Android استفاده می‌کند. <strong>در دستگاه‌های روت‌شده یا دارای سیستم‌عامل تغییریافته، اعتبارسنجی مجوز Pro ممکن است به‌درستی کار نکند.</strong>"],
         ["h", "1. کنترل‌کننده داده و اطلاعات تماس"],
         ["p", "بر اساس مقررات عمومی حفاظت از داده‌ها (GDPR) و قوانین جاری، کنترل‌کننده داده‌ها عبارت است از:"],
         ["h", "2. ارتباط محلی (بدون وابستگی به فضای ابری)"],
